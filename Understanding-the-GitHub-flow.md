@@ -1,8 +1,8 @@
 GitHub flow is a lightweight, branch-based workflow that supports teams and projects where deployments are made regularly. This guide explains how and why GitHub flow works.
 
-[[/img/Understanding the GitHub flow-1.png]]
-
 ## Step 1: Create a branch
+
+[[/img/Understanding the GitHub flow-1.png]]
 
 When you're working on a project, you're going to have a bunch of different features or ideas in progress at any given time – some of which are ready to go, and others which are not. Branching exists to help you manage this workflow.
 
@@ -12,9 +12,9 @@ When you create a branch in your project, you're creating an environment where y
 
 Your branch name should be descriptive (e.g., `refactor-authentication`, `user-content-cache-key`, `make-retina-avatars`), so that others can see what is being worked on.
 
-[[/img/Understanding the GitHub flow-2.png]]
-
 ## Step 2: Add commits
+
+[[/img/Understanding the GitHub flow-2.png]]
 
 Once your branch has been created, it's time to start making changes. Whenever you add, edit, or delete a file, you're making a commit, and adding them to your branch. This process of adding commits keeps track of your progress as you work on a feature branch.
 
@@ -24,9 +24,9 @@ Commits also create a transparent history of your work that others can follow to
 
 Commit messages are important, especially since Git tracks your changes and then displays them as commits once they're pushed to the server. By using [commit templates](https://gist.github.com/joshbuchea/6f47e86d2510bce28f8e7f42ae84c716#file-semantic-commit-messages-md) you make your commit messages a lot more clear, you can make it easier for other people to follow along and provide feedback.
 
-[[/img/Understanding the GitHub flow-3.png]]
-
 ## Step 3: Open a Pull Request
+
+[[/img/Understanding the GitHub flow-3.png]]
 
 Pull Requests initiate discussion about your commits. Because they're tightly integrated with the underlying Git repository, anyone can see exactly what changes would be merged if they accept your request.
 
@@ -36,9 +36,9 @@ You can open a Pull Request at any point during the development process: when yo
 
 Pull Requests are useful for contributing to open source projects and for managing changes to shared repositories. If you're using a **Fork & Pull Model**, Pull Requests provide a way to notify project maintainers about the changes you'd like them to consider. If you're using a **Shared Repository Model**, Pull Requests help start code review and conversation about proposed changes before they're merged into the master branch.
 
-[[/img/Understanding the GitHub flow-4.png]]
-
 ## Step 4: Discuss and review your code
+
+[[/img/Understanding the GitHub flow-4.png]]
 
 Once a Pull Request has been opened, the person or team reviewing your changes may have questions or comments. Perhaps the coding style doesn't match project guidelines, the change is missing unit tests, or maybe everything looks great and props are in order. Pull Requests are designed to encourage and capture this type of conversation.
 
@@ -48,17 +48,17 @@ You can also continue to push to your branch in light of discussion and feedback
 
 Pull Request comments are written in Markdown, so you can embed images and emoji, use pre-formatted text blocks, and other lightweight formatting.
 
-[[/img/Understanding the GitHub flow-5.png]]
-
 ## Step 5: Deploy
+
+[[/img/Understanding the GitHub flow-5.png]]
 
 With GitHub, you can deploy from a branch for final testing in production before merging to master.
 
 Once your pull request has been reviewed and the branch passes your tests, you can deploy your changes to verify them in production. If your branch causes issues, you can roll it back by deploying the existing master into production.
 
-[[/img/Understanding the GitHub flow-6.png]]
-
 ## Step 6: Merge
+
+[[/img/Understanding the GitHub flow-6.png]]
 
 Now that your changes have been verified in production, it is time to merge your code into the master branch.
 

@@ -1,6 +1,6 @@
 GitHub flow is a lightweight, branch-based workflow that supports teams and projects where deployments are made regularly. This guide explains how and why GitHub flow works.
 
->image-1
+![Create a branch](./img/Understanding the GitHub flow-1.png)
 
 ## Step 1: Create a branch
 
@@ -12,7 +12,7 @@ When you create a branch in your project, you're creating an environment where y
 
 Your branch name should be descriptive (e.g., `refactor-authentication`, `user-content-cache-key`, `make-retina-avatars`), so that others can see what is being worked on.
 
->image-2
+![Add commits](./img/Understanding the GitHub flow-2.png)
 
 ## Step 2: Add commits
 
@@ -24,7 +24,7 @@ Commits also create a transparent history of your work that others can follow to
 
 Commit messages are important, especially since Git tracks your changes and then displays them as commits once they're pushed to the server. By using [commit templates](https://gist.github.com/joshbuchea/6f47e86d2510bce28f8e7f42ae84c716#file-semantic-commit-messages-md) you make your commit messages a lot more clear, you can make it easier for other people to follow along and provide feedback.
 
-> image-3
+![Open a Pull Request](./img/Understanding the GitHub flow-3.png)
 
 
 ## Step 3: Open a Pull Request
@@ -37,7 +37,7 @@ You can open a Pull Request at any point during the development process: when yo
 
 Pull Requests are useful for contributing to open source projects and for managing changes to shared repositories. If you're using a **Fork & Pull Model**, Pull Requests provide a way to notify project maintainers about the changes you'd like them to consider. If you're using a **Shared Repository Model**, Pull Requests help start code review and conversation about proposed changes before they're merged into the master branch.
 
-> image-4
+![Discuss and review your code](./img/Understanding the GitHub flow-4.png)
 
 ## Step 4: Discuss and review your code
 
@@ -49,29 +49,17 @@ You can also continue to push to your branch in light of discussion and feedback
 
 Pull Request comments are written in Markdown, so you can embed images and emoji, use pre-formatted text blocks, and other lightweight formatting.
 
-> image-5
+![Deploy](./img/Understanding the GitHub flow-5.png)
 
-## Step 5: Discuss and review your code
-
-Once a Pull Request has been opened, the person or team reviewing your changes may have questions or comments. Perhaps the coding style doesn't match project guidelines, the change is missing unit tests, or maybe everything looks great and props are in order. Pull Requests are designed to encourage and capture this type of conversation.
-
-You can also continue to push to your branch in light of discussion and feedback about your commits. If someone comments that you forgot to do something or if there is a bug in the code, you can fix it in your branch and push up the change. GitHub will show your new commits and any additional feedback you may receive in the unified Pull Request view.
-
-### ProTip
-
-Pull Request comments are written in Markdown, so you can embed images and emoji, use pre-formatted text blocks, and other lightweight formatting.
-
-> image-6
-
-## Step 6: Deploy
+## Step 5: Deploy
 
 With GitHub, you can deploy from a branch for final testing in production before merging to master.
 
 Once your pull request has been reviewed and the branch passes your tests, you can deploy your changes to verify them in production. If your branch causes issues, you can roll it back by deploying the existing master into production.
 
-> image-7
+![Merge](./img/Understanding the GitHub flow-6.png)
 
-## Merge
+## Step 6: Merge
 
 Now that your changes have been verified in production, it is time to merge your code into the master branch.
 

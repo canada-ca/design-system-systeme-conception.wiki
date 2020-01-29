@@ -1,7 +1,5 @@
----
-title: Jekyll on macOS
----
-Jekyll on macOS
+# Jekyll on macOS
+
 ## Install Command Line Tools
 First, you need to install the command-line tools to be able to compile native extensions, open a terminal and run:
 

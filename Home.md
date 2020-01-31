@@ -1,4 +1,4 @@
-![Design assets - actifs de conception](https://eng.uber.com/wp-content/uploads/2019/04/Header.png)
+![Design assets - actifs de conception](https://xd.adobe.com/ideas/wp-content/uploads/2019/10/Design-Systems.jpg)
 
 ## English
 <details>
